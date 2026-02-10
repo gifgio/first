@@ -1,0 +1,43 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5a1c3;
+}
+
+.container {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.image {
+    width: 600px;
+    margin-bottom: 50px;
+}
+
+.buttons {
+    margin-top: 20px;
+}
+
+button {
+    font-size: 26px;          
+    padding: 22px 45px;       
+    margin: 15px;             
+    cursor: pointer;
+    border: none;
+    border-radius: 14px;
+}
+
+
+#yesBtn {
+    background-color: #ff4d88;
+    color: white;
+}
+
+#noBtn {
+    background-color: #757070;
+    color: white;
+}
